@@ -1,0 +1,5 @@
+- **Immersive Premium Hero Experience**: A visually striking landing section featuring high-resolution imagery and elegant typography to establish the brand's luxury positioning immediately upon entry.
+- **Interactive Dessert Gallery & Specifications**: A dynamic catalog where users can explore various dessert categories, with detailed views for each item including flavor profiles, key ingredients, and unique craftsmanship details.
+- **Localized Tiruppur Brand Presence**: A dedicated section highlighting the premium shop's location in Tiruppur, Tamil Nadu, including integrated maps and clear contact information for local clientele.
+- **Sophisticated Motion Design**: Implementation of smooth transitions, interactive hover states, and scroll-based animations throughout the site to ensure a high-end, "top-class" user experience.
+- **Signature Collection Showcase**: A curated section designed to highlight seasonal specials and best-selling premium treats, emphasizing the exclusivity and quality of the ingredients used.
